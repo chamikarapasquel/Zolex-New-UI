@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-mint-50: #f0fdfa;
+  --color-mint-100: #ccfbf1;
+  --color-mint-500: #14b8a6;
+  --color-mint-600: #0d9488;
+  
+  --color-coral-50: #fff1f2;
+  --color-coral-500: #f43f5e;
+  --color-coral-600: #e11d48;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-slate-900 bg-white;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
+
+.chat-bubble-user {
+  @apply bg-mint-500 text-white rounded-2xl rounded-tr-none px-4 py-2 max-w-[80%] self-end;
+}
+
+.chat-bubble-ai {
+  @apply bg-slate-100 text-slate-800 rounded-2xl rounded-tl-none px-4 py-2 max-w-[80%] self-start;
+}
